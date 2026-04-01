@@ -1,0 +1,45 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: notificationapp
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/notification_db
+    username: postgres
+    password: 190902
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+  output:
+    ansi:
+      enabled: ALWAYS
+
+  mail:
+    host: smtp.gmail.com
+    port: 587
+    username: prathmgajre2@gmail.com
+    password: vvvv pmss eeyb reml
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+            required: true
+
+twilio:
+  account:
+    sid: AC3bb16cc9ee13bc10c22e9995b9bbf764
+  auth:
+    token: dad3b44ce405a14184e5dfac7a1faca5
+  whatsapp:
+    from: whatsapp:+14155238886
+
