@@ -33,7 +33,7 @@ public class NotificationServiceImpl implements NotificationService {
                 .status(NotificationStatus.PENDING)
                 .createdAt(LocalDateTime.now())
                 .build();
-
+        
         Notification saved = notificationRepository.save(notification);
 
         try {
