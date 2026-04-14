@@ -1,0 +1,13 @@
+🧾 *MahaDISCOM - Payment Receipt*
+
+Dear {{userName}},
+
+Your payment receipt is confirmed.
+
+🔢 Connection: {{connectionId}}
+💰 Amount: ₹{{amount}}
+🧾 Transaction: {{transactionId}}
+📅 Date: {{paymentDate}}
+
+Thank you!
+📞 1800-XXX-XXXX

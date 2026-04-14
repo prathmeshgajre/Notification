@@ -1,0 +1,12 @@
+📄 *MahaDISCOM - ID Expired*
+
+Dear {{userName}},
+
+Your ID proof has expired.
+
+📄 Document: {{documentType}}
+📅 Expired: {{expiryDate}}
+⏳ Overdue: {{daysLeft}} days
+
+Submit updated ID to avoid service issues.
+📞 1800-XXX-XXXX

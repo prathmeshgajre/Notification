@@ -1,0 +1,14 @@
+⭐ *MahaDISCOM - Feedback*
+
+Dear {{userName}},
+
+How was our service?
+
+🎫 Complaint: {{complaintId}}
+📋 Type: {{complaintType}}
+
+Share your feedback:
+🔗 {{feedbackLink}}
+
+Your feedback helps us improve!
+📞 1800-XXX-XXXX

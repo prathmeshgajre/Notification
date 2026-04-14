@@ -1,0 +1,12 @@
+✅ *MahaDISCOM - Complaint Registered*
+
+Dear {{userName}},
+
+Your complaint is registered.
+
+🎫 ID: *{{complaintId}}*
+📋 Type: {{complaintType}}
+🔢 Connection: {{connectionId}}
+
+We will assign an officer shortly.
+📞 1800-XXX-XXXX

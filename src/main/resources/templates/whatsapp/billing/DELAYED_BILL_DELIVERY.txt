@@ -1,0 +1,10 @@
+ℹ️ *MahaDISCOM - Delayed Bill*
+
+Dear {{userName}},
+
+Your bill for {{billingMonth}} is delayed.
+
+🔢 Connection: {{connectionId}}
+
+Bill will be delivered shortly.
+📞 1800-XXX-XXXX

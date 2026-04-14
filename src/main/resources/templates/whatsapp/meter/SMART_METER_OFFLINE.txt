@@ -1,0 +1,13 @@
+⚠️ *MahaDISCOM - Smart Meter Offline*
+
+Dear {{userName}},
+
+Your smart meter is offline.
+
+🔢 Connection: {{connectionId}}
+🆔 Meter: {{meterId}}
+🕐 Last Online: {{lastOnlineTime}}
+⏰ Alert Time: {{alertTime}}
+
+Our team will check your meter.
+📞 1800-XXX-XXXX

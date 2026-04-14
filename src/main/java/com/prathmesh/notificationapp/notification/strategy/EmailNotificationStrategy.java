@@ -2,10 +2,13 @@ package com.prathmesh.notificationapp.notification.strategy;
 
 import com.prathmesh.notificationapp.notification.entity.Notification;
 import com.prathmesh.notificationapp.notification.enumtype.ChannelType;
+import jakarta.mail.MessagingException;
+import jakarta.mail.internet.MimeMessage;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.mail.SimpleMailMessage;
 import org.springframework.mail.javamail.JavaMailSender;
+import org.springframework.mail.javamail.MimeMessageHelper;
 import org.springframework.stereotype.Component;
 
 @Component
@@ -17,23 +20,31 @@ public class EmailNotificationStrategy implements NotificationStrategy{
 
     @Override
     public void send(Notification notification) {
+        sendWithSubject(notification, "Notification from Mahadiscom");
+    }
 
-        try{
-            SimpleMailMessage mail = new SimpleMailMessage();
-            mail.setTo(notification.getRecipient());
-            mail.setSubject("Notification from App");
-            mail.setText(notification.getMessage());
+    public void sendWithSubject(Notification notification, String subject) {
+        try {
+            MimeMessage mimeMessage = mailSender.createMimeMessage();
+            MimeMessageHelper helper = new MimeMessageHelper(
+                    mimeMessage, true, "UTF-8");
 
-            mailSender.send(mail);
+            helper.setTo(notification.getRecipient());
+            helper.setSubject(subject);
 
-            System.out.println("Email send successfully");
+            // Auto-detect HTML vs plain text
+            boolean isHtml = notification.getMessage().trim().startsWith("<");
+            helper.setText(notification.getMessage(), isHtml);
 
-        }catch (Exception e){
-            log.error("Failed to send email to: {} | Reason: {}",
-                    notification.getRecipient(), e.getMessage(), e);
-            throw e;
+            mailSender.send(mimeMessage);
+            log.info("Email sent to: {}", notification.getRecipient());
+
+        } catch (MessagingException ex) {
+            log.error("Email failed to: {} | Reason: {}",
+                    notification.getRecipient(), ex.getMessage(), ex);
+            throw new RuntimeException(
+                    "Email delivery failed: " + ex.getMessage(), ex);
         }
-
     }
 
     @Override

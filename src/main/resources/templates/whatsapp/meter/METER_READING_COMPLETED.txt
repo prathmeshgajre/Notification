@@ -1,0 +1,14 @@
+✅ *MahaDISCOM - Reading Done*
+
+Dear {{userName}},
+
+Meter reading completed successfully.
+
+🔢 Connection: {{connectionId}}
+📅 Date: {{date}}
+📊 Previous: {{previousReading}} units
+📊 Current: {{currentReading}} units
+⚡ Used: {{unitsRead}} units
+
+Bill will be generated soon.
+📞 1800-XXX-XXXX

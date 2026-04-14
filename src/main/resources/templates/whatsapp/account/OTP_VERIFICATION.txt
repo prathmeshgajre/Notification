@@ -1,0 +1,9 @@
+🔐 *MahaDISCOM OTP*
+
+Dear {{userName}},
+
+Your OTP is: *{{otp}}*
+Valid for: {{expiryMinutes}} minutes
+
+Do NOT share this OTP with anyone.
+📞 1800-XXX-XXXX

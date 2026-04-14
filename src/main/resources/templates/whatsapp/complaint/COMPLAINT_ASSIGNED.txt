@@ -1,0 +1,12 @@
+👷 *MahaDISCOM - Officer Assigned*
+
+Dear {{userName}},
+
+Officer assigned to your complaint.
+
+🎫 ID: {{complaintId}}
+👷 Officer: {{officerName}}
+📞 Contact: {{officerPhone}}
+⏱ ETA: {{estimatedTime}}
+
+📞 1800-XXX-XXXX

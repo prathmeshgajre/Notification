@@ -1,0 +1,12 @@
+⏰ *MahaDISCOM - KYC Expiring*
+
+Dear {{userName}},
+
+Your KYC is expiring soon!
+
+🔢 Connection: {{connectionId}}
+📅 Expiry: {{kycExpiryDate}}
+⏳ Days Left: {{daysLeft}}
+
+Renew KYC to avoid interruption.
+📞 1800-XXX-XXXX

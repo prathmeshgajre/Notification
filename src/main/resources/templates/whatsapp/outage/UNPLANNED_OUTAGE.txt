@@ -1,0 +1,12 @@
+🚨 *MahaDISCOM - Power Outage*
+
+Dear Customer,
+
+Unplanned outage reported in your area.
+
+📍 Area: {{areaName}}
+🔧 Reason: {{reason}}
+⏰ Reported at: {{startTime}}
+
+Our team is working on restoration.
+📞 1800-XXX-XXXX

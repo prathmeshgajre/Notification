@@ -1,0 +1,10 @@
+🚨 *EMERGENCY - MahaDISCOM*
+
+LIVE WIRE DOWN - DANGER!
+
+📍 Location: {{location}}
+⚠️ Details: {{description}}
+🏚️ Landmark: {{nearestLandmark}}
+
+STAY AWAY. Call emergency NOW:
+📞 {{helplineNumber}}

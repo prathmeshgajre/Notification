@@ -1,0 +1,12 @@
+🔴 *MahaDISCOM - Service Disconnected*
+
+Dear {{userName}},
+
+Your electricity has been disconnected.
+
+🔢 Connection: {{connectionId}}
+📋 Consumer: {{consumerNumber}}
+💰 Outstanding: ₹{{outstandingAmount}}
+
+Clear dues to restore service.
+📞 1800-XXX-XXXX

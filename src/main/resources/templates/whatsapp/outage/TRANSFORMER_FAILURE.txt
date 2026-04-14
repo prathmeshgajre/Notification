@@ -1,0 +1,13 @@
+🚨 *MahaDISCOM - Transformer Failure*
+
+Dear Customer,
+
+Transformer failure reported near your area.
+
+📍 Location: {{location}}
+🔧 Fault: {{faultType}}
+🆔 Transformer: {{transformerId}}
+⏱ Est. Restore: {{estimatedRestoreTime}}
+
+Our team is working on it.
+📞 1800-XXX-XXXX

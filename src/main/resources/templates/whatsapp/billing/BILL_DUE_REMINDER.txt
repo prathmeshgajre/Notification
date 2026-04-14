@@ -1,0 +1,13 @@
+⏰ *MahaDISCOM - Due Reminder*
+
+Dear {{userName}},
+
+Your bill payment is due soon!
+
+🔢 Connection: {{connectionId}}
+💰 Amount: *₹{{amount}}*
+📆 Due Date: {{dueDate}}
+⏳ Days Left: *{{daysLeft}}*
+
+Pay now to avoid late charges.
+📞 1800-XXX-XXXX

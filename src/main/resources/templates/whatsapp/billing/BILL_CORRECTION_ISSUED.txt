@@ -1,0 +1,13 @@
+📋 *MahaDISCOM - Bill Correction*
+
+Dear {{userName}},
+
+Your previous bill has been corrected.
+
+🔢 Connection: {{connectionId}}
+📋 Consumer: {{consumerNumber}}
+📅 Month: {{billingMonth}}
+💰 Corrected Amount: ₹{{amount}}
+
+Please pay the corrected amount.
+📞 1800-XXX-XXXX

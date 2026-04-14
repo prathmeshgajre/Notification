@@ -1,0 +1,11 @@
+📋 *MahaDISCOM - Documents Required*
+
+Dear {{userName}},
+
+Documents missing for your application.
+
+📋 Application: {{applicationNumber}}
+📄 Missing: {{missingDocuments}}
+
+Please submit documents at the nearest office.
+📞 1800-XXX-XXXX

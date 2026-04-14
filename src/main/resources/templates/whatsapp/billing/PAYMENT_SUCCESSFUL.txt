@@ -1,0 +1,14 @@
+✅ *MahaDISCOM - Payment Success*
+
+Dear {{userName}},
+
+Payment received successfully!
+
+🔢 Connection: {{connectionId}}
+📋 Consumer: {{consumerNumber}}
+💰 Amount: *₹{{amount}}*
+🧾 Txn ID: {{transactionId}}
+📅 Date: {{paymentDate}}
+
+Thank you for paying on time!
+📞 1800-XXX-XXXX

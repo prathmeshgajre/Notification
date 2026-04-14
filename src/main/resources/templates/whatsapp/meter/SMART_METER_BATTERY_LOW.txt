@@ -1,0 +1,13 @@
+🔋 *MahaDISCOM - Battery Low*
+
+Dear {{userName}},
+
+Smart meter battery is low.
+
+🔢 Connection: {{connectionId}}
+🆔 Meter: {{meterId}}
+🔋 Battery: {{batteryLevel}}%
+⏰ Time: {{alertTime}}
+
+Our team will replace battery soon.
+📞 1800-XXX-XXXX

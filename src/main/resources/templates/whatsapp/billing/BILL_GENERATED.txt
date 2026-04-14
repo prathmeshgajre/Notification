@@ -1,0 +1,15 @@
+⚡ *MahaDISCOM - Bill Generated*
+
+Dear {{userName}},
+
+Your electricity bill is ready.
+
+🔢 Connection ID: {{connectionId}}
+📋 Consumer No: {{consumerNumber}}
+📅 Month: {{billingMonth}}
+⚡ Units: {{unitsConsumed}} kWh
+💰 Amount: *₹{{amount}}*
+📆 Due Date: *{{dueDate}}*
+
+Pay on time to avoid penalty.
+📞 1800-XXX-XXXX | mahadiscom.in

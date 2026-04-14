@@ -1,0 +1,13 @@
+🔌 *MahaDISCOM - Planned Outage*
+
+Dear Customer,
+
+Scheduled maintenance in your area:
+
+📍 Area: {{areaName}}
+📅 Date: {{date}}
+⏰ {{startTime}} to {{endTime}}
+🔧 Reason: {{reason}}
+
+We regret the inconvenience.
+📞 1800-XXX-XXXX

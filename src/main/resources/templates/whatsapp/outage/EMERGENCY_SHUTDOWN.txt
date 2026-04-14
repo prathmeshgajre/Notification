@@ -1,0 +1,13 @@
+🚨 *MahaDISCOM - EMERGENCY SHUTDOWN*
+
+Dear Customer,
+
+Emergency power shutdown in your area!
+
+📍 Area: {{areaName}}
+📅 Date: {{date}}
+⏰ From: {{startTime}}
+❗ Reason: {{reason}}
+
+Our team is working on restoration.
+📞 1800-XXX-XXXX

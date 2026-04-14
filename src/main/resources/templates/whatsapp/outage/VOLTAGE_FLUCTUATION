@@ -1,0 +1,13 @@
+⚠️ *MahaDISCOM - Voltage Warning*
+
+Dear Customer,
+
+Voltage fluctuation detected in your area!
+
+📍 Area: {{areaName}}
+⚡ Current: {{voltageLevel}}
+📊 Normal: {{normalRange}}
+⏰ Time: {{time}}
+
+Switch off sensitive appliances.
+📞 1800-XXX-XXXX

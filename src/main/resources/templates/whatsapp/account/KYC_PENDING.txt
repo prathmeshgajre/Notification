@@ -1,0 +1,11 @@
+📋 *MahaDISCOM - KYC Pending*
+
+Dear {{userName}},
+
+Your KYC is incomplete.
+
+🔢 Connection: {{connectionId}}
+
+Complete KYC to avoid service disruption.
+Visit nearest Mahadiscom office.
+📞 1800-XXX-XXXX

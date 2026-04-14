@@ -11,10 +11,10 @@ import java.time.LocalDateTime;
 @Builder
 public class NotificationResponse {
 
-    private Long id;
-    private String recipient;
-    private ChannelType channelType;
-    private String message;
+    private Long              id;
+    private String            recipient;
+    private ChannelType       channelType;
+    private String            message;
     private NotificationStatus status;
-    private LocalDateTime createdAt;
+    private LocalDateTime     createdAt;
 }

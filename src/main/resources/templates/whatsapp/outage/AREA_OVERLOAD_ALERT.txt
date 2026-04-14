@@ -1,0 +1,13 @@
+⚠️ *MahaDISCOM - Area Overload*
+
+Dear Customer,
+
+High load detected in your area.
+
+📍 Area: {{areaName}}
+📅 Date: {{date}}
+⏰ {{startTime}} to {{endTime}}
+🔧 Reason: {{reason}}
+
+Please reduce usage if possible.
+📞 1800-XXX-XXXX

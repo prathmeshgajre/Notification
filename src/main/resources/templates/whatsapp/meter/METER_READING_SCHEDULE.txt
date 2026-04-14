@@ -1,0 +1,12 @@
+📊 *MahaDISCOM - Meter Reading*
+
+Dear {{userName}},
+
+Meter reading scheduled at your premises.
+
+🔢 Connection: {{connectionId}}
+📅 Date: {{date}}
+⏰ Time: {{startTime}} to {{endTime}}
+
+Please ensure access to meter.
+📞 1800-XXX-XXXX

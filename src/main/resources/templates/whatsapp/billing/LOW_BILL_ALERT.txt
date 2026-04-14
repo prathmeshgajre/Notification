@@ -1,0 +1,14 @@
+ℹ️ *MahaDISCOM - Low Bill Alert*
+
+Dear {{userName}},
+
+Unusual drop in electricity usage noticed.
+
+🔢 Connection: {{connectionId}}
+📅 Month: {{billingMonth}}
+📉 Previous: ₹{{previousAmount}}
+📉 Current: ₹{{currentAmount}}
+🔻 Change: {{increasePercent}}
+
+If this seems wrong, contact us.
+📞 1800-XXX-XXXX

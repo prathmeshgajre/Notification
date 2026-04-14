@@ -1,0 +1,13 @@
+⚠️ *MahaDISCOM - Disconnection Warning*
+
+Dear {{userName}},
+
+Your connection may be disconnected!
+
+🔢 Connection: {{connectionId}}
+📋 Consumer: {{consumerNumber}}
+💰 Outstanding: ₹{{outstandingAmount}}
+📅 Disconnection Date: {{disconnectionDate}}
+
+Pay immediately to avoid disconnection.
+📞 1800-XXX-XXXX

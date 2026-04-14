@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head><meta charset="UTF-8"/>
+    <style>
+        body{font-family:Arial,sans-serif;background:#f4f4f4;margin:0;padding:0}
+        .wrap{max-width:600px;margin:30px auto;background:#fff;border-radius:8px;overflow:hidden}
+        .hdr{background:#00695c;color:#fff;padding:24px 32px}
+        .hdr h1{margin:0;font-size:20px}
+        .bod{padding:32px;color:#333;font-size:14px}
+        .box{background:#e0f2f1;border-left:4px solid #00695c;padding:16px;border-radius:4px;margin:20px 0}
+        .row{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid #eee}
+        .ftr{background:#f9f9f9;padding:16px 32px;font-size:12px;color:#999;text-align:center}
+    </style>
+</head>
+<body>
+<div class="wrap">
+    <div class="hdr"><h1>ℹ️ Low Bill Alert</h1></div>
+    <div class="bod">
+        <p>Dear <strong>{{userName}}</strong>,</p>
+        <div class="box">Unusual drop in electricity usage detected.</div>
+        <div class="row"><span>Connection ID</span><span>{{connectionId}}</span></div>
+        <div class="row"><span>Billing Month</span><span>{{billingMonth}}</span></div>
+        <div class="row"><span>Previous Amount</span><span>₹{{previousAmount}}</span></div>
+        <div class="row"><span>Current Amount</span><strong>₹{{currentAmount}}</strong></div>
+        <div class="row"><span>Change</span><span>{{increasePercent}}</span></div>
+        <p style="margin-top:16px">If this seems incorrect, please contact us.</p>
+    </div>
+    <div class="ftr">MahaDISCOM | Helpline: 1800-XXX-XXXX | mahadiscom.in</div>
+</div>
+</body></html>

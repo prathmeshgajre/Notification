@@ -1,0 +1,13 @@
+⚡ *MahaDISCOM - Load Shedding*
+
+Dear Customer,
+
+Load shedding scheduled in your area.
+
+📍 Area: {{areaName}}
+📅 Date: {{date}}
+⏰ {{startTime}} to {{endTime}}
+🔧 Reason: {{reason}}
+
+Please plan accordingly.
+📞 1800-XXX-XXXX

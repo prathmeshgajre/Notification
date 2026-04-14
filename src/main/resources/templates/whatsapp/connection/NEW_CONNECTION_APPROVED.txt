@@ -1,0 +1,12 @@
+✅ *MahaDISCOM - Connection Approved*
+
+Dear {{userName}},
+
+Your new connection is approved!
+
+📋 Application: {{applicationNumber}}
+🔢 Connection ID: {{connectionId}}
+📅 Approval Date: {{approvalDate}}
+
+Welcome to MahaDISCOM!
+📞 1800-XXX-XXXX

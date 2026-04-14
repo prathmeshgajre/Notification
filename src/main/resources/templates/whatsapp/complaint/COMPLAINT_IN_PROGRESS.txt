@@ -1,0 +1,12 @@
+⚙️ *MahaDISCOM - In Progress*
+
+Dear {{userName}},
+
+Your complaint is being worked on.
+
+🎫 ID: {{complaintId}}
+📋 Type: {{complaintType}}
+👷 Officer: {{officerName}}
+⏱ Expected: {{estimatedTime}}
+
+📞 1800-XXX-XXXX

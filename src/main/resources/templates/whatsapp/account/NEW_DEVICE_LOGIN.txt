@@ -1,0 +1,12 @@
+🔐 *MahaDISCOM - Security Alert*
+
+Dear {{userName}},
+
+New device login detected on your account!
+
+📱 Device: {{deviceInfo}}
+📍 Location: {{loginLocation}}
+🕐 Time: {{loginTime}}
+
+Not you? Change password immediately.
+📞 1800-XXX-XXXX

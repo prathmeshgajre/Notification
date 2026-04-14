@@ -1,0 +1,13 @@
+⏰ *MahaDISCOM - Temp Connection Expiry*
+
+Dear {{userName}},
+
+Your temporary connection is expiring soon!
+
+🔢 Connection: {{connectionId}}
+🎯 Purpose: {{purposeOfConnection}}
+📅 Expiry Date: {{expiryDate}}
+⏳ Days Left: {{daysLeft}}
+
+Contact us to extend if needed.
+📞 1800-XXX-XXXX

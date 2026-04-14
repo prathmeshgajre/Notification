@@ -1,0 +1,12 @@
+⚠️ *MahaDISCOM - Late Payment Penalty*
+
+Dear {{userName}},
+
+A late payment penalty has been applied.
+
+🔢 Connection: {{connectionId}}
+💰 Penalty: ₹{{penalty}}
+💰 Total Due: ₹{{totalAmount}}
+
+Pay immediately to avoid disconnection.
+📞 1800-XXX-XXXX

@@ -1,0 +1,12 @@
+📄 *MahaDISCOM - Document Expired*
+
+Dear {{userName}},
+
+Your address proof has expired.
+
+📄 Document: {{documentType}}
+📅 Expired: {{expiryDate}}
+⏳ Overdue: {{daysLeft}} days
+
+Submit updated document immediately.
+📞 1800-XXX-XXXX

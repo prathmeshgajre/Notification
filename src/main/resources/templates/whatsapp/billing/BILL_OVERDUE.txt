@@ -1,0 +1,13 @@
+🚨 *MahaDISCOM - Bill Overdue*
+
+Dear {{userName}},
+
+Your bill payment is OVERDUE!
+
+🔢 Connection: {{connectionId}}
+💰 Amount: *₹{{amount}}*
+📆 Was Due: {{dueDate}}
+
+Late charges are being applied.
+Pay immediately to avoid disconnection.
+📞 1800-XXX-XXXX

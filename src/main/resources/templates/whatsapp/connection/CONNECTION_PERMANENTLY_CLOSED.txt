@@ -1,0 +1,11 @@
+🔒 *MahaDISCOM - Connection Closed*
+
+Dear {{userName}},
+
+Your connection has been permanently closed.
+
+🔢 Connection: {{connectionId}}
+📋 Consumer: {{consumerNumber}}
+
+Contact us if this was an error.
+📞 1800-XXX-XXXX

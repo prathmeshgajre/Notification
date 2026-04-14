@@ -1,0 +1,11 @@
+✅ *MahaDISCOM - Power Restored*
+
+Dear Customer,
+
+Power has been restored in your area!
+
+📍 Area: {{areaName}}
+⏰ Restored at: {{startTime}}
+
+Thank you for your patience.
+📞 1800-XXX-XXXX

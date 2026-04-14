@@ -1,0 +1,14 @@
+⚠️ *MahaDISCOM - High Bill Alert*
+
+Dear {{userName}},
+
+Unusual increase in your electricity usage!
+
+🔢 Connection: {{connectionId}}
+📅 Month: {{billingMonth}}
+📈 Previous: ₹{{previousAmount}}
+📈 Current: ₹{{currentAmount}}
+🔺 Increase: {{increasePercent}}
+
+Please check for appliance issues.
+📞 1800-XXX-XXXX

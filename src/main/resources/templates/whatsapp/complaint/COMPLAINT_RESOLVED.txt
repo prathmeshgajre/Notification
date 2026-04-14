@@ -1,0 +1,14 @@
+✅ *MahaDISCOM - Complaint Resolved*
+
+Dear {{userName}},
+
+Your complaint has been resolved!
+
+🎫 ID: {{complaintId}}
+📋 Type: {{complaintType}}
+📅 Resolved: {{resolvedDate}}
+
+Rate your experience:
+🔗 {{feedbackLink}}
+
+📞 1800-XXX-XXXX

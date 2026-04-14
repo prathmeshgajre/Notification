@@ -1,0 +1,13 @@
+👷 *MahaDISCOM - Reader Assigned*
+
+Dear {{userName}},
+
+Meter reader assigned for your connection.
+
+🔢 Connection: {{connectionId}}
+👷 Reader: {{readerName}}
+📞 Contact: {{readerPhone}}
+📅 Date: {{date}}
+⏰ Time: {{startTime}}
+
+📞 1800-XXX-XXXX

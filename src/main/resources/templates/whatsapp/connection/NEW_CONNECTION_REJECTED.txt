@@ -1,0 +1,11 @@
+❌ *MahaDISCOM - Application Rejected*
+
+Dear {{userName}},
+
+Your connection application was rejected.
+
+📋 Application: {{applicationNumber}}
+❌ Reason: {{rejectionReason}}
+
+Contact us to resolve this issue.
+📞 1800-XXX-XXXX

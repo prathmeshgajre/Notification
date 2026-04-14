@@ -1,0 +1,13 @@
+❌ *MahaDISCOM - Payment Failed*
+
+Dear {{userName}},
+
+Your payment could not be processed.
+
+🔢 Connection: {{connectionId}}
+💰 Amount: ₹{{amount}}
+🧾 Txn ID: {{transactionId}}
+❌ Reason: {{failureReason}}
+
+Please retry or use another method.
+📞 1800-XXX-XXXX

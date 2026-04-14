@@ -1,0 +1,13 @@
+🔴 *MahaDISCOM - Feeder Off*
+
+Dear Customer,
+
+Feeder has gone OFF in your area.
+
+🔌 Feeder: {{feederName}}
+📍 Area: {{areaName}}
+⏰ Time: {{time}}
+🔧 Reason: {{reason}}
+
+Restoration in progress.
+📞 1800-XXX-XXXX

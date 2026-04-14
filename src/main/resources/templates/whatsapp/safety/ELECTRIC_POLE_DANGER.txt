@@ -1,0 +1,10 @@
+🚨 *SAFETY ALERT - MahaDISCOM*
+
+DANGER: Electric pole hazard reported!
+
+📍 Location: {{location}}
+⚠️ Details: {{description}}
+
+DO NOT go near the area.
+Call emergency: {{helplineNumber}}
+📞 1800-XXX-XXXX

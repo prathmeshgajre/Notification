@@ -1,0 +1,12 @@
+🟢 *MahaDISCOM - Feeder Restored*
+
+Dear Customer,
+
+Power supply has been restored!
+
+🔌 Feeder: {{feederName}}
+📍 Area: {{areaName}}
+⏰ Restored at: {{time}}
+
+Thank you for your patience.
+📞 1800-XXX-XXXX

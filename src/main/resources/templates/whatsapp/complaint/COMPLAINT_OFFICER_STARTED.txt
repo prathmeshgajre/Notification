@@ -1,0 +1,11 @@
+🔧 *MahaDISCOM - Work Started*
+
+Dear {{userName}},
+
+Officer has started working on your complaint.
+
+🎫 ID: {{complaintId}}
+👷 Officer: {{officerName}}
+⏱ Est. Completion: {{estimatedTime}}
+
+📞 1800-XXX-XXXX

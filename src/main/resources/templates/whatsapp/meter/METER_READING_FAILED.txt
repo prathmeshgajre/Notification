@@ -1,0 +1,12 @@
+⚠️ *MahaDISCOM - Reading Failed*
+
+Dear {{userName}},
+
+Meter reading attempt was unsuccessful.
+
+🔢 Connection: {{connectionId}}
+📅 Date: {{date}}
+❌ Reason: {{failureReason}}
+
+Please ensure premises access on next visit.
+📞 1800-XXX-XXXX

@@ -1,0 +1,11 @@
+🟢 *MahaDISCOM - Service Restored*
+
+Dear {{userName}},
+
+Your electricity has been restored!
+
+🔢 Connection: {{connectionId}}
+📋 Consumer: {{consumerNumber}}
+
+Thank you for clearing your dues.
+📞 1800-XXX-XXXX

@@ -1,0 +1,12 @@
+🔌 *MahaDISCOM - Linked to Outage*
+
+Dear {{userName}},
+
+Your complaint is linked to an area outage.
+
+🎫 ID: {{complaintId}}
+📋 Type: {{complaintType}}
+⏱ Est. Restore: {{estimatedTime}}
+
+Our team is working on the outage.
+📞 1800-XXX-XXXX

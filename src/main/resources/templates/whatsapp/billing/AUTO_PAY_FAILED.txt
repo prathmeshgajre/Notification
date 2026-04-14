@@ -1,0 +1,12 @@
+❌ *MahaDISCOM - Auto-Pay Failed*
+
+Dear {{userName}},
+
+Your auto-debit has failed!
+
+🔢 Connection: {{connectionId}}
+💰 Amount: ₹{{amount}}
+❌ Reason: {{failureReason}}
+
+Please pay manually to avoid disconnection.
+📞 1800-XXX-XXXX

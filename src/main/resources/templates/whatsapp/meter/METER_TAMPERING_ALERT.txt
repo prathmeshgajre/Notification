@@ -1,0 +1,13 @@
+🚨 *MahaDISCOM - Tampering Alert*
+
+Dear {{userName}},
+
+Meter tampering detected!
+
+🔢 Connection: {{connectionId}}
+🆔 Meter: {{meterId}}
+📅 Date: {{date}}
+
+This is a serious offense.
+Legal action may be taken.
+📞 1800-XXX-XXXX

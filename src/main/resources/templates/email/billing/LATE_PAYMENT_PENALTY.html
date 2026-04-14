@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head><meta charset="UTF-8"/>
+    <style>
+        body{font-family:Arial,sans-serif;background:#f4f4f4;margin:0;padding:0}
+        .wrap{max-width:600px;margin:30px auto;background:#fff;border-radius:8px;overflow:hidden}
+        .hdr{background:#bf360c;color:#fff;padding:24px 32px}
+        .hdr h1{margin:0;font-size:20px}
+        .bod{padding:32px;color:#333;font-size:14px}
+        .box{background:#fbe9e7;border-left:4px solid #bf360c;padding:16px;border-radius:4px;margin:20px 0}
+        .row{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid #eee}
+        .btn{display:inline-block;margin-top:20px;padding:12px 28px;background:#bf360c;color:#fff;text-decoration:none;border-radius:6px}
+        .ftr{background:#f9f9f9;padding:16px 32px;font-size:12px;color:#999;text-align:center}
+    </style>
+</head>
+<body>
+<div class="wrap">
+    <div class="hdr"><h1>⚠️ Late Payment Penalty Applied</h1></div>
+    <div class="bod">
+        <p>Dear <strong>{{userName}}</strong>,</p>
+        <div class="box"><strong>A late payment penalty has been added to your account.</strong></div>
+        <div class="row"><span>Connection ID</span><span>{{connectionId}}</span></div>
+        <div class="row"><span>Penalty Amount</span><strong style="color:#bf360c">₹{{penalty}}</strong></div>
+        <div class="row"><span>Total Amount Due</span><strong style="color:#bf360c">₹{{totalAmount}}</strong></div>
+        <p style="margin-top:16px">Pay immediately to avoid further charges.</p>
+        <a href="#" class="btn">Pay Now</a>
+    </div>
+    <div class="ftr">MahaDISCOM | Helpline: 1800-XXX-XXXX | mahadiscom.in</div>
+</div>
+</body></html>

@@ -1,0 +1,12 @@
+⚠️ *MahaDISCOM - Complaint Escalated*
+
+Dear {{userName}},
+
+Your complaint has been escalated.
+
+🎫 ID: {{complaintId}}
+📋 Type: {{complaintType}}
+❗ Reason: {{escalationReason}}
+
+A senior officer will attend shortly.
+📞 1800-XXX-XXXX

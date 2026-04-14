@@ -1,0 +1,10 @@
+✅ *Welcome to MahaDISCOM!*
+
+Hello {{userName}},
+
+Your account has been successfully registered.
+
+🔢 Consumer Number: *{{consumerNumber}}*
+
+Thank you for choosing MahaDISCOM.
+📞 1800-XXX-XXXX
